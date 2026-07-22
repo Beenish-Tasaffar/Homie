@@ -57,8 +57,6 @@ This structure gives the product a recognizable emotional identity instead of a 
 
 ## Architecture
 
-![Homie architecture diagram](./packatedaigram.drawio%20(1).png)
-
 ```mermaid
 graph TD
     subgraph Mobile ["Mobile App Package - React Native"]
