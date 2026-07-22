@@ -33,6 +33,11 @@ The design language is intentionally soft and friendly:
 - cute mascot-driven branding
 - calm, comforting UI motion
 - light glass and card surfaces
+## App Screenshots
+
+<img width="893" height="839" alt="image" src="https://github.com/user-attachments/assets/875882d0-426d-48c5-b100-d14189969c99" />
+<img width="756" height="670" alt="image" src="https://github.com/user-attachments/assets/33afc20e-fb78-420d-834f-7893fef0209a" />
+<img width="619" height="578" alt="image" src="https://github.com/user-attachments/assets/1b17c4fc-3491-4e54-8f9c-fda54783684f" />
 
 ## Teddy Bear Structure
 
