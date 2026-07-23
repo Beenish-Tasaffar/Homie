@@ -1,4 +1,5 @@
 # Homie
+<img width="1800" height="600" alt="homie_logo" src="https://github.com/user-attachments/assets/0cfc14d4-c8c3-47ab-9acc-bc990076bfd1" />
 
 Homie is a warm, pink-themed Next.js app built around a cute teddy-bear companion. The experience combines emotional memory tracking, chat and voice input, memory search, and a soft visual identity designed to feel supportive and personal.
 
