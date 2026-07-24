@@ -130,12 +130,106 @@ If cross-device accounts are added later, the storage layer can be swapped out c
 ## Project Structure
 
 ```text
-homie-app/
+homie/
+├── app/
+│   ├── (auth)/
+│   │   ├── login/
+│   │   ├── register/
+│   │   └── forgot-password/
+│   │
+│   ├── dashboard/
+│   │   ├── memories/
+│   │   ├── search/
+│   │   ├── chat/
+│   │   ├── analytics/
+│   │   ├── settings/
+│   │   └── page.tsx
+│   │
+│   ├── onboarding/
+│   ├── api/
+│   │   ├── auth/
+│   │   ├── chat/
+│   │   ├── memories/
+│   │   ├── embeddings/
+│   │   ├── search/
+│   │   ├── upload/
+│   │   └── user/
+│   │
+│   ├── globals.css
+│   ├── layout.tsx
+│   ├── page.tsx
+│   └── loading.tsx
+│
 ├── components/
+│   ├── ui/
+│   ├── layout/
+│   ├── chat/
+│   ├── memories/
+│   ├── dashboard/
+│   ├── search/
+│   ├── settings/
+│   ├── auth/
 │   └── homie-bear.tsx
-├── DEPLOYMENT.md
+│
+├── lib/
+│   ├── ai/
+│   │   ├── embeddings.ts
+│   │   ├── llm.ts
+│   │   ├── summarizer.ts
+│   │   └── retrieval.ts
+│   │
+│   ├── database.ts
+│   ├── auth.ts
+│   ├── utils.ts
+│   ├── pinecone.ts
+│   └── supabase.ts
+│
+├── hooks/
+│   ├── useChat.ts
+│   ├── useMemory.ts
+│   └── useSearch.ts
+│
+├── context/
+│   ├── AuthContext.tsx
+│   └── ThemeContext.tsx
+│
+├── services/
+│   ├── memory.service.ts
+│   ├── search.service.ts
+│   ├── chat.service.ts
+│   └── upload.service.ts
+│
+├── types/
+│   ├── memory.ts
+│   ├── chat.ts
+│   └── user.ts
+│
+├── public/
+│   ├── images/
+│   ├── icons/
+│   └── teddy/
+│
+├── prisma/
+│   ├── schema.prisma
+│   └── migrations/
+│
+├── scripts/
+│   ├── seed.ts
+│   └── embeddings.ts
+│
+├── .env.local
+├── .gitignore
+├── components.json
+├── next.config.mjs
+├── postcss.config.mjs
+├── tailwind.config.ts
+├── tsconfig.json
 ├── package.json
-└── README.md
+├── package-lock.json
+├── README.md
+├── DEPLOYMENT.md
+├── LICENSE
+└── docker-compose.yml
 ```
 
 ## Tech Stack
